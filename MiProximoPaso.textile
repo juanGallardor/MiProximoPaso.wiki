@@ -1,0 +1,28 @@
+<body>
+    <h1>MiProximoPaso</h1>
+    <h2>Ingenieria de requisitos</h2>
+
+<hr>  
+  
+<p><strong>Estado revision</strong></p>
+    <p><strong>Elaborada por: <br>-Juan Gallardo-<br>-Sebastian Lopez-<br>-Miguel Mendoza-</strong></p>
+    <p><strong>Octubre 2024</strong></p>
+
+    <hr>
+
+<h2>Table of Contents</h2>
+    <ol>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#goals-and-scope">Goals and Scope</a></li>
+        <li><a href="#system-overview">System Overview</a></li>
+        <li>
+            <a href="#requirements">Requirements</a>
+            <ul>
+                <li><a href="#functional-requirements">Functional Requirements</a></li>
+                <li><a href="#non-functional-requirements">Non-Functional Requirements</a></li>
+            </ul>
+        </li>
+        <li><a href="#appendices">Appendices</a></li>
+    </ol>
+
+    
